@@ -1,0 +1,5 @@
+{
+  "name": "Catch the Ball",
+  "description": "A reflex game where users catch a moving ball on a canvas, translated from visual block coding to React.",
+  "requestFramePermissions": []
+}
